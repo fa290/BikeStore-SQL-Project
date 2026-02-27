@@ -1,0 +1,2 @@
+SET IDENTITY_INSERT sales.staffs OFF;
+GO
